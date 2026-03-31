@@ -10,7 +10,7 @@ public class ShelterService {
     private List<Animal> animals = new ArrayList<>();
     private Map<UUID, Animal> animalsById = new HashMap<>();
 
-    // Тестовые данные (как в main)
+
     public ShelterService() {
         addAnimal(new Animal("Рекс", "Собака", "Овчарка", 2, "дружелюбный"));
         addAnimal(new Animal("Бим", "Кот", "Британец", 1, "спокойный"));
